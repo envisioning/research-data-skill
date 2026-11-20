@@ -1,0 +1,22 @@
+{
+  "name": "envisioning-research-data",
+  "description": "Agent skills and plugins from Envisioning.",
+  "owner": {
+    "name": "Envisioning",
+    "url": "https://www.envisioning.com"
+  },
+  "plugins": [
+    {
+      "name": "envisioning-research-data",
+      "source": "./",
+      "description": "Produce research data that a radar can show and a reader can check: scored metrics, sources, entry and intro texts, plain JSON.",
+      "category": "research",
+      "tags": [
+        "research data",
+        "radar",
+        "scoring",
+        "data quality"
+      ]
+    }
+  ]
+}
