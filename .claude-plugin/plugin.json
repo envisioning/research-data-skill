@@ -1,8 +1,8 @@
 {
   "name": "envisioning-research-data",
   "displayName": "Envisioning Research Data",
-  "version": "0.1.0",
-  "description": "Envisioning's rules for research data an agent produces for a radar or chart: scope, categories, tags, scored metrics with blind double scoring, entry and intro texts, sources and a plain JSON format, with a publish checklist.",
+  "version": "0.2.0",
+  "description": "Envisioning's rules for building a research dataset an agent can be trusted with: measured and judged values, blind double scoring with agreement checks, normalizing without imputing, entry and method texts, sources and a plain JSON format, with a checklist before publishing. Includes a radar profile.",
   "author": {
     "name": "Envisioning",
     "url": "https://www.envisioning.com"
@@ -12,11 +12,13 @@
   "license": "MIT",
   "keywords": [
     "research data",
-    "technology radar",
+    "dataset",
     "data quality",
     "scoring rubric",
     "inter-rater agreement",
-    "technology readiness",
+    "composite index",
+    "benchmark",
+    "technology radar",
     "data visualization",
     "foresight"
   ],

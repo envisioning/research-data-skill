@@ -1,11 +1,11 @@
 # Default scales
 
-Envisioning's research collections use these three scales unless the
-collection's question needs others. Each value has a label and a description.
-Use them as they are, or write your own with the same parts (step 4.2 of the
-skill).
+Three judged scales Envisioning uses for technologies and other emerging
+items. Each value has a label and a description. Use them as they are, or
+write your own with the same parts (step 4.1 of the skill). Add an anchor from
+your own dataset for each value before you score.
 
-## Readiness (TRL), 1 to 9, distance from the center
+## Readiness (TRL), 1 to 9
 
 Technology Readiness Level is a scale from 1 to 9 that describes how mature a
 technology is, from basic research to proven operational use. Higher is more
@@ -23,7 +23,7 @@ mature.
 | 8 | Deployed | Actual systems are proven through successful operations. |
 | 9 | Established | Fully deployed systems operate reliably with tracked performance. |
 
-## Impact on <domain>, 1 to 5, bubble size
+## Impact on <domain>, 1 to 5
 
 How much the item changes practice in the collection's domain. Name the
 domain in the label: "Impact on construction", not "Impact".
@@ -36,7 +36,7 @@ domain in the label: "Impact on construction", not "Impact".
 | 4 | High | Shapes practices or expectations. |
 | 5 | Very high | Defines or disrupts the space. |
 
-## Investment, 1 to 5, bar
+## Investment, 1 to 5
 
 Resources committed to the item today: funding, programs, deployments. Not
 the investment it would need.
@@ -51,8 +51,8 @@ the investment it would need.
 
 ## Explainer pattern
 
-For each metric, the intro gives one block:
+For each scale, the intro gives one block:
 
-1. How to read the visual: "Distance from the center shows readiness. Items near the center are closest to everyday use." Choose the direction your radar draws and say it.
-2. What the scale measures, in one sentence.
-3. The low end and the high end, in one sentence each.
+1. What the scale measures, in one sentence.
+2. The low end and the high end, in one sentence each.
+3. How the output shows it. On a radar, for example: "Distance from the center shows readiness. Items near the center are closest to everyday use."

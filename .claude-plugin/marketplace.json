@@ -9,13 +9,14 @@
     {
       "name": "envisioning-research-data",
       "source": "./",
-      "description": "Produce research data that a radar can show and a reader can check: scored metrics, sources, entry and intro texts, plain JSON.",
+      "description": "Build research datasets a reader can trust: measured and judged values, scoring with agreement checks, sources, texts, plain JSON.",
       "category": "research",
       "tags": [
         "research data",
-        "radar",
+        "dataset",
         "scoring",
-        "data quality"
+        "data quality",
+        "radar"
       ]
     }
   ]
