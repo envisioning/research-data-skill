@@ -32,8 +32,8 @@ The skill is free and sends us nothing. It pairs with our [foresight skill](http
 In a Claude Code session, run:
 
 ```
-/plugin marketplace add envisioning/research-data-skill
-/plugin install envisioning-research-data@envisioning-research-data
+/plugin marketplace add envisioning/skills
+/plugin install envisioning-research-data@envisioning
 ```
 
 Ask Claude to build a dataset, score items on a rubric, build an index from indicators, write the method text for a dataset, or check whether a dataset is ready to publish, and it uses the skill. Call it directly with `/envisioning-research-data:research-data`.
